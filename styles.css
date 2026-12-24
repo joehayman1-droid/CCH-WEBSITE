@@ -42,3 +42,14 @@
 /* v6 leadership portraits */
 .about .portrait{aspect-ratio:4/5;overflow:hidden}
 .portrait-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+
+/* v9: temporary stick-figure portrait, until a real photo is available. */
+.portrait-placeholder{background:#e6e2d8}
+.stick-figure{position:relative;display:block;width:100px;height:160px;color:#777c71}
+.stick-figure i{display:block;position:absolute;background:currentColor;border-radius:6px}
+.stick-figure .stick-head{top:0;left:29px;width:42px;height:42px;border:4px solid currentColor;background:transparent;border-radius:50%}
+.stick-figure .stick-body{top:40px;left:48px;width:4px;height:65px}
+.stick-figure .stick-arms{top:62px;left:9px;width:82px;height:4px}
+.stick-figure .stick-leg{top:101px;left:48px;width:4px;height:59px;transform-origin:top center}
+.stick-figure .stick-leg.left{transform:rotate(31deg)}
+.stick-figure .stick-leg.right{transform:rotate(-31deg)}

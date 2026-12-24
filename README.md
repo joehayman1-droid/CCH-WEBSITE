@@ -13,3 +13,5 @@ Version 6: leadership titles updated per Joe. Dale and Joe's portraits are retou
 Version 7: adds Scott's AI-assisted portrait from supplied photographs. Sunglasses retained because the source photographs do not show his eyes. All three portraits are now present for the team's approval.
 
 Version 8: updates Scott's portrait without sunglasses using the additional user-supplied photograph as an uncovered-eye reference, retaining the longer beard and consistent portrait design.
+
+Version 9: removes Scott's unapproved AI-assisted portrait from the review page and uses a temporary stick-figure placeholder at Joe's request.
