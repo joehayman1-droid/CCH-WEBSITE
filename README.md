@@ -15,3 +15,5 @@ Version 7: adds Scott's AI-assisted portrait from supplied photographs. Sunglass
 Version 8: updates Scott's portrait without sunglasses using the additional user-supplied photograph as an uncovered-eye reference, retaining the longer beard and consistent portrait design.
 
 Version 9: removes Scott's unapproved AI-assisted portrait from the review page and uses a temporary stick-figure placeholder at Joe's request.
+
+Version 10: replaces the stick figure with Joe's approved AI-assisted portrait of Scott based on the new, current source photographs. It can be replaced with a fresh photograph in the future.
