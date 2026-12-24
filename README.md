@@ -9,3 +9,5 @@ Version 4: the summer dusk exterior is a labeled AI-assisted seasonal visualizat
 Version 5: replaces the seasonal visualization with two newly supplied actual lake-house photographs, displayed in a wider layout to preserve their architecture. The two homes' interior photographs are not grouped until their identity can be confirmed. No location identifiers or metadata should be included in exported imagery.
 
 Version 6: leadership titles updated per Joe. Dale and Joe's portraits are retouched from their supplied photographs; Scott's photograph remains a placeholder.
+
+Version 7: adds Scott's AI-assisted portrait from supplied photographs. Sunglasses retained because the source photographs do not show his eyes. All three portraits are now present for the team's approval.
