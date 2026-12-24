@@ -53,3 +53,24 @@
 .stick-figure .stick-leg{top:101px;left:48px;width:4px;height:59px;transform-origin:top center}
 .stick-figure .stick-leg.left{transform:rotate(31deg)}
 .stick-figure .stick-leg.right{transform:rotate(-31deg)}
+
+/* V11: selected project photography, editorial collection cards */
+.signature{padding-block:86px 65px}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:38px}
+.project-feature{min-width:0}
+.project-open{position:relative;display:block;width:100%;padding:0;border:0;background:#384039;color:white;text-align:left;overflow:hidden}
+.project-open img{display:block;width:100%;aspect-ratio:4/4.5;object-fit:cover;object-position:center;transition:transform .3s}
+.project-open:hover img{transform:scale(1.025)}
+.project-open-overlay{position:absolute;left:0;right:0;bottom:0;padding:25px 16px 14px;background:linear-gradient(transparent,#17201cdf);display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;gap:10px}
+.project-open-overlay span{font-size:20px}
+.project-description{padding:18px 0 19px;border-bottom:1px solid var(--line)}
+.project-description h3{font-size:27px;margin-bottom:10px}
+.project-description p{color:var(--muted);font-size:15px;margin:0}
+.text-link{display:inline-block;font-size:14px;font-weight:700;border-bottom:1px solid #a38a65;margin-top:25px}
+.text-link span{margin-left:5px}
+#gallery{padding-top:40px}
+.approach-assurance{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;border-top:1px solid var(--line);margin-top:35px;padding-top:30px}
+.approach-assurance h3{font-size:27px}
+.approach-assurance p{margin:0;color:var(--muted)}
+.approach-assurance .button{justify-self:start;grid-column:1/-1}
+@media(max-width:700px){.signature{padding-block:56px 36px}.project-grid{grid-template-columns:1fr;gap:24px;margin-top:24px}.project-open img{aspect-ratio:4/3}.project-description{padding:13px 0 18px}.project-description h3{font-size:25px}.approach-assurance{grid-template-columns:1fr;gap:25px}.approach-assurance .button{grid-column:auto}#gallery{padding-top:32px}}

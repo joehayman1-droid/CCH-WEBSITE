@@ -17,3 +17,5 @@ Version 8: updates Scott's portrait without sunglasses using the additional user
 Version 9: removes Scott's unapproved AI-assisted portrait from the review page and uses a temporary stick-figure placeholder at Joe's request.
 
 Version 10: replaces the stick figure with Joe's approved AI-assisted portrait of Scott based on the new, current source photographs. It can be replaced with a fresh photograph in the future.
+
+Version 11: selected homes and interiors introduces three photo collections, with an actual lakefront home sourced from a continuous archive photo sequence and two interior collections grouped by matching visual detail and closely related photos. The grouping is review copy pending the team confirming project identity. Five additional source-photo retouches are selectively used in the galleries. Expanded the building process and client communication narrative without naming the company's pricing model or inventing history.
