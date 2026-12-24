@@ -32,3 +32,9 @@
 .gallery-card[data-title="Summer evenings"] img{object-position:center 48%}
 .pool-feature{display:grid;grid-template-columns:1.1fr 1fr;min-height:480px}.pool-visual{position:relative;min-height:420px;overflow:hidden}.pool-visual img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 40%}.pool-feature .pool-inner{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:25px;max-width:760px;padding:66px clamp(30px,5vw,84px);margin:0}.pool-feature .pool-inner h2{font-size:clamp(36px,4.2vw,58px)}
 @media(max-width:760px){.pool-feature{grid-template-columns:1fr;min-height:0}.pool-visual{min-height:0;aspect-ratio:4/3}.pool-feature .pool-inner{padding:46px 6%;gap:18px}}
+
+/* v5: wide exterior photography preserves the proportions of a home. */
+@media(min-width:961px){.gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.gallery-card{grid-column:span 2}.gallery-card.featured-exterior{grid-column:span 3}}
+.gallery-card.featured-exterior img{aspect-ratio:3/2;object-position:center;object-fit:cover}
+@media(max-width:960px){.gallery-card.featured-exterior{grid-column:span 2}}
+@media(max-width:380px){.gallery-card.featured-exterior{grid-column:auto}}

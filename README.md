@@ -5,3 +5,5 @@ GitHub Pages static review site. New custom construction is primary; selective r
 The review build is noindex. Leadership bios are draft copy and team portraits are placeholders. The three testimonial samples are explicitly identified as illustrative and must be replaced with actual approved client statements before launch. Contact form prepares an email rather than storing or silently sending personal information.
 
 Version 4: the summer dusk exterior is a labeled AI-assisted seasonal visualization of an actual project, using the actual summer exterior as an additional reference. Replaces the previous winter dusk photograph. The bathroom photograph is a different actual Christie project detail selected from the archive.
+
+Version 5: replaces the seasonal visualization with two newly supplied actual lake-house photographs, displayed in a wider layout to preserve their architecture. The two homes' interior photographs are not grouped until their identity can be confirmed. No location identifiers or metadata should be included in exported imagery.
