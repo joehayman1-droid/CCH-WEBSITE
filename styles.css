@@ -38,3 +38,7 @@
 .gallery-card.featured-exterior img{aspect-ratio:3/2;object-position:center;object-fit:cover}
 @media(max-width:960px){.gallery-card.featured-exterior{grid-column:span 2}}
 @media(max-width:380px){.gallery-card.featured-exterior{grid-column:auto}}
+
+/* v6 leadership portraits */
+.about .portrait{aspect-ratio:4/5;overflow:hidden}
+.portrait-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}

@@ -7,3 +7,5 @@ The review build is noindex. Leadership bios are draft copy and team portraits a
 Version 4: the summer dusk exterior is a labeled AI-assisted seasonal visualization of an actual project, using the actual summer exterior as an additional reference. Replaces the previous winter dusk photograph. The bathroom photograph is a different actual Christie project detail selected from the archive.
 
 Version 5: replaces the seasonal visualization with two newly supplied actual lake-house photographs, displayed in a wider layout to preserve their architecture. The two homes' interior photographs are not grouped until their identity can be confirmed. No location identifiers or metadata should be included in exported imagery.
+
+Version 6: leadership titles updated per Joe. Dale and Joe's portraits are retouched from their supplied photographs; Scott's photograph remains a placeholder.
