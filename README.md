@@ -21,3 +21,5 @@ Version 10: replaces the stick figure with Joe's approved AI-assisted portrait o
 Version 11: selected homes and interiors introduces three photo collections, with an actual lakefront home sourced from a continuous archive photo sequence and two interior collections grouped by matching visual detail and closely related photos. The grouping is review copy pending the team confirming project identity. Five additional source-photo retouches are selectively used in the galleries. Expanded the building process and client communication narrative without naming the company's pricing model or inventing history.
 
 Version 12: replaces the regional nature image with Joe’s approved AI-assisted retouch of the supplied lakeside chair photograph. Exported without embedded location metadata.
+
+Version 13: adds the approved deck and copper/soffit retouches as an explicitly labeled current-project craftsmanship feature following the building process, not a completed-home gallery. Images are web-optimized and stripped of embedded metadata.

@@ -78,3 +78,6 @@
 /* V12: keep the sunset and chair visible within the regional landscape panel. */
 .region-photo{min-height:420px;background-position:center 45%}
 @media(max-width:700px){.region-photo{min-height:360px}}
+
+/* V13: workmanship from a current project, separate from completed portfolio. */
+.craft-feature{padding-top:28px;padding-bottom:78px}.craft-feature .gallery-head{align-items:end}.craft-feature h2{font-size:clamp(36px,4.25vw,58px)}.craft-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}.craft-photos figure{margin:0}.craft-photos img{width:100%;aspect-ratio:4/5;display:block;object-fit:cover;object-position:center 46%;background:#e6e2d8}.craft-photos figcaption{font-family:var(--serif);font-size:23px;line-height:1.2;margin-top:12px}.craft-feature .gallery-note{margin-top:18px}@media(max-width:700px){.craft-feature{padding-top:8px;padding-bottom:48px}.craft-photos{grid-template-columns:1fr;gap:24px;margin-top:24px}.craft-photos figcaption{font-size:20px}}
